@@ -37,6 +37,8 @@
 		"format:check": "oxfmt --check",
 		"typecheck": "bun check",
 		"test": "bun test --max-concurrency=1",
+		"test:changed": "bun test --max-concurrency=1 --changed",
+		"test:branch": "bun test --max-concurrency=1 --changed=origin/master",
 		"build": "tsc -p tsconfig.build.json",
 		"pack:check": "node scripts/pack-check.mjs",
 		"dead-code": "bunx --bun fallow@3 dead-code --fail-on-regression",
