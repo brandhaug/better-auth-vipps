@@ -96,6 +96,11 @@ of Vipps network calls; it does not replace Better Auth's callback implementatio
 No real Vipps credentials are used by tests or CI. `bun run validate` also checks
 that the packed package contains the ESM entry point and declarations.
 
+While iterating, `bun run test:changed` runs only the tests affected by
+uncommitted edits, and `bun run test:branch` runs those affected versus
+`origin/master`; run the latter before opening a PR. Run the full suite once before
+finishing (`bun run test`). CI always runs the full suite.
+
 Tooling follows the sibling projects: Bun catalogs, strict TypeScript, Oxfmt,
 type-aware Oxlint, lint-staged, Fallow, Conventional Commit PR titles, and
 release-please on `master`. See [SPEC.md](SPEC.md) for design references, remaining
