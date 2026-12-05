@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.9](https://github.com/brandhaug/better-auth-vipps/compare/better-auth-vipps-v0.1.8...better-auth-vipps-v0.1.9) (2026-12-05)
+
+
+### Miscellaneous
+
+* **deps:** bump all-patch-updates dependencies ([#73](https://github.com/brandhaug/better-auth-vipps/issues/73)) ([ba74fb9](https://github.com/brandhaug/better-auth-vipps/commit/ba74fb9940d46fb3db3ba841b7d117339b6969a5))
+* **deps:** bump all-patch-updates dependencies ([#75](https://github.com/brandhaug/better-auth-vipps/issues/75)) ([b9b71a0](https://github.com/brandhaug/better-auth-vipps/commit/b9b71a099f8853ef01a47dee35dbf45ed12ce2c5))
+* **deps:** bump jose from 6.2.18 to 6.2.19 ([#77](https://github.com/brandhaug/better-auth-vipps/issues/77)) ([38c6ab5](https://github.com/brandhaug/better-auth-vipps/commit/38c6ab572135986dba27784deb212722f4d554fe))
+* **deps:** bump lint-staged from 17.6.1 to 17.6.2 ([#70](https://github.com/brandhaug/better-auth-vipps/issues/70)) ([d293a85](https://github.com/brandhaug/better-auth-vipps/commit/d293a859e00a9bdde393f62b40b2bd11c8edf1a5))
+* **deps:** bump oxc dependencies ([#72](https://github.com/brandhaug/better-auth-vipps/issues/72)) ([63e3030](https://github.com/brandhaug/better-auth-vipps/commit/63e30302ca8ca5d12d7febb9411f1b99dc0023ee))
+* **test:** run only affected tests with --changed ([#74](https://github.com/brandhaug/better-auth-vipps/issues/74)) ([4b4b6a8](https://github.com/brandhaug/better-auth-vipps/commit/4b4b6a84c79794fab0ac91caa995c545bee1136d))
+
 ## [0.1.8](https://github.com/brandhaug/better-auth-vipps/compare/better-auth-vipps-v0.1.7...better-auth-vipps-v0.1.8) (2026-11-25)
 
 
